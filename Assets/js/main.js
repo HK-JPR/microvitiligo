@@ -151,7 +151,7 @@ function initContactForm() {
 
     if (feedback) {
       feedback.className = "alert alert-success mt-3";
-      feedback.innerHTML = `<i class="fa-solid fa-circle-check me-2" aria-hidden="true"></i>Thank you, <strong>${escapeHtml(patientName)}</strong>. Your consultation request has been prepared. Our Jaipur clinic team will contact you shortly via phone or WhatsApp (+91 63763 55100).`;
+      feedback.innerHTML = `<i class="fa-solid fa-circle-check me-2" aria-hidden="true"></i>Thank you, <strong>${escapeHtml(patientName)}</strong>. Your consultation request has been prepared. Our Jaipur clinic team will contact you shortly via phone or WhatsApp (+91 88757 77767).`;
       feedback.classList.remove("d-none");
     }
 
